@@ -1,0 +1,118 @@
+{
+  "theme": "dark",
+  "archetype": "4 (Swiss & High-Contrast) + Command Console",
+  "emotional_tone": "Authoritative, Industrial, High-Tech, Cinematic, Precision",
+  "global_rules": {
+    "backgrounds": "Deep Obsidian (#09090B) default. No full-page gradients. Use subtle radial glows mapping to the active category color.",
+    "surfaces": "Glassmorphic precision: bg-zinc-900/60, backdrop-blur-2xl, border border-white/10. No thick shadows, use 1px inner glows.",
+    "typography": "High-contrast structural typography. No Inter or Roboto. Use Cabinet Grotesk for Headings, IBM Plex Sans for body, and IBM Plex Mono for all numeric/metric data.",
+    "spacing_and_layout": "Bento 'Control Room' grid. Dense, perfectly aligned data widgets. Use gap-4 or gap-6. Avoid rounded-2xl or 3xl; use rounded-none, rounded-sm, or rounded-md for a technical feel.",
+    "animations": "Mandatory Framer Motion. Smooth crossfades and color-shifts between categories. Micro-interactions on buttons (border tracing, subtle scale).",
+    "accessibility": "Ensure text contrast over dark backgrounds. Provide visually distinct hover states."
+  },
+  "color_system": {
+    "base": {
+      "background": "zinc-950",
+      "surface": "zinc-900",
+      "border": "zinc-800",
+      "text_primary": "zinc-50",
+      "text_secondary": "zinc-400",
+      "text_muted": "zinc-500"
+    },
+    "dynamic_categories": {
+      "manufacturing": {
+        "accent": "amber-500",
+        "bg_glow": "amber-500/10",
+        "vibe": "Industrial gear motion, hazard stripes, factory floor"
+      },
+      "scm": {
+        "accent": "emerald-400",
+        "bg_glow": "emerald-400/10",
+        "vibe": "Flowing supply chains, green radar grids, routing lines"
+      },
+      "logistics": {
+        "accent": "blue-500",
+        "bg_glow": "blue-500/10",
+        "vibe": "Moving routes, GPS tracking nodes, neon blue pulse"
+      },
+      "accounts": {
+        "accent": "cyan-400",
+        "bg_glow": "cyan-400/10",
+        "vibe": "Ledger grids, numerical readouts, candlestick charts"
+      },
+      "hr": {
+        "accent": "pink-500",
+        "bg_glow": "pink-500/10",
+        "vibe": "Organic people networks, glowing soft nodes, magenta pulses"
+      },
+      "operations": {
+        "accent": "red-500",
+        "bg_glow": "red-500/10",
+        "vibe": "Control panel dashboard, warning dials, pure command center"
+      },
+      "p2p": {
+        "accent": "orange-500",
+        "bg_glow": "orange-500/10",
+        "vibe": "Transactional pipelines, continuous flow arrows"
+      },
+      "afs": {
+        "accent": "rose-300",
+        "bg_glow": "rose-300/10",
+        "vibe": "Stitched grids, fabric texture overlaps, precise cuts"
+      }
+    }
+  },
+  "typography": {
+    "font_imports": [
+      "@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,900,700,500,400&display=swap');",
+      "@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap');"
+    ],
+    "headings": {
+      "family": "font-['Cabinet_Grotesk',sans-serif]",
+      "weight": "font-black or font-bold",
+      "tracking": "tracking-tighter",
+      "usage": "Hero headers, major section titles, dramatic statistics."
+    },
+    "body": {
+      "family": "font-['IBM_Plex_Sans',sans-serif]",
+      "weight": "font-normal to font-medium",
+      "tracking": "tracking-normal",
+      "usage": "Paragraphs, tooltips, descriptive content."
+    },
+    "mono": {
+      "family": "font-['IBM_Plex_Mono',monospace]",
+      "weight": "font-medium",
+      "tracking": "tracking-widest",
+      "usage": "Data points, module codes, overlines, terminal text in AI bot."
+    }
+  },
+  "components": {
+    "hero_section": "Immersive command console format. A giant interactive category selector on the left/top. When a user clicks a category (e.g., 'Logistics'), Framer Motion <AnimatePresence> morphs the entire page accent color, background grid, and hero 3D/abstract visualization (e.g., to blue GPS nodes). Use the dynamic_categories accents.",
+    "ai_consultant_bot": " Claude Sonnet 4.5 powered bot. It should NOT look like a generic drift widget. Make it a 'Console Terminal' embedded in the UI or a glassmorphic command palette (like Raycast) that slides in. Mono typography for bot status ('SYSTEM: ONLINE', 'AWAITING QUERY').",
+    "bento_grid": "Use grid-cols-12 for complex data visualizations. Example: Col-span-8 for main chart, Col-span-4 for live data feed. Strictly align heights.",
+    "cards": "Shadcn Card heavily customized: bg-transparent, backdrop-blur, border-zinc-800, hover:border-[var(--active-category-color)] transition-colors duration-500. Inner content structured strictly.",
+    "navigation": "Sticky, backdrop-blur-xl, border-b border-white/10. Include primary ERP modules as dropdowns using Shadcn Navigation Menu.",
+    "forms": "Dark mode Shadcn Inputs. Focus rings MUST match the currently selected active category color."
+  },
+  "image_urls": {
+    "manufacturing_texture": {
+      "url": "https://images.unsplash.com/photo-1756477436005-8ac1d0ecb78b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxkYXJrJTIwaW5kdXN0cmlhbCUyMG1hbnVmYWN0dXJpbmclMjBtYWNoaW5lcnl8ZW58MHx8fHwxNzc3NDQwNTEwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Dark close-up of drill machinery. Use with overlay for Manufacturing category."
+    },
+    "server_texture": {
+      "url": "https://images.unsplash.com/photo-1762163516269-3c143e04175c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxkYXJrJTIwZGF0YSUyMGNlbnRlciUyMHNlcnZlcnN8ZW58MHx8fHwxNzc3NDQwNTEwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Dark server rack with green lights. Use as background texture with heavy black gradient mask."
+    },
+    "network_texture": {
+      "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxkYXJrJTIwZGF0YSUyMGNlbnRlciUyMHNlcnZlcnN8ZW58MHx8fHwxNzc3NDQwNTEwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Dark networking cables. Use for Operations or SCM."
+    }
+  },
+  "implementation_instructions": {
+    "step_1": "Setup tailwind.config.js with the custom fonts (Cabinet Grotesk, IBM Plex Sans, IBM Plex Mono) and expand the color palette to include the dynamic category accents.",
+    "step_2": "Build a React Context or Zustand store to hold the `activeCategory` state. This state will drive the Tailwind color classes dynamically (e.g., `text-${activeCategory.accent}`). Use CSS variables if Tailwind dynamic classes get too complex.",
+    "step_3": "Create the Morphing Layout Component. Wrap the main content area in Framer Motion's AnimatePresence. As activeCategory changes, animate the background texture/grid and swap out the right-side visual components.",
+    "step_4": "Develop the AI Consultant interface. Build it as a structural command line interface overlaid on the site rather than a standard floating bubble. Use Shadcn components for the chat inputs.",
+    "step_5": "Ensure every interactive component has a `data-testid` attribute."
+  }
+}
