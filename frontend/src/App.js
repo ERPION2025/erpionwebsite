@@ -7,6 +7,8 @@ import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
 
 import HomePage from "./pages/HomePage";
+import ServicesPage from "./pages/ServicesPage";
+import IndustriesPage from "./pages/IndustriesPage";
 import ModulesIndexPage from "./pages/ModulesIndexPage";
 import ModulePage from "./pages/ModulePage";
 import PricingPage from "./pages/PricingPage";
@@ -23,6 +25,8 @@ function App() {
           <Navigation />
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/services" element={<ServicesPage />} />
+            <Route path="/industries" element={<IndustriesPage />} />
             <Route path="/modules" element={<ModulesIndexPage />} />
             <Route path="/modules/:id" element={<ModulePage />} />
             <Route path="/pricing" element={<PricingPage />} />

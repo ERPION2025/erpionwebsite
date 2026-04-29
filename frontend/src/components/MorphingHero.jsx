@@ -1,28 +1,30 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { useCategory } from "../context/CategoryContext";
+import { useContent } from "../hooks/useContent";
 import CategorySelector from "./CategorySelector";
 import CategoryVisual from "./CategoryVisual";
 
 export default function MorphingHero() {
   const { active } = useCategory();
+  const { content } = useContent();
+  const hero = content?.hero || {};
 
   return (
     <section data-testid="hero-section" className="relative overflow-hidden">
-      {/* radial glow background */}
       <div className="absolute inset-0 radial-glow pointer-events-none" />
       <div className="absolute inset-0 grid-bg opacity-60 pointer-events-none" />
 
       <div className="relative mx-auto max-w-7xl px-6 pt-16 pb-20 grid lg:grid-cols-12 gap-10">
-        {/* Left side */}
         <div className="lg:col-span-7 flex flex-col justify-center">
           <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500 mb-6 flex items-center gap-3">
             <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: active.accent }} />
-            // ERP.OS / VERTICAL: <span style={{ color: active.accent }}>{active.code}</span>
+            {hero.kicker || "// ERPNEXT • FRAPPE CLOUD • AI WORKFLOWS"}
           </div>
 
           <h1 className="font-display font-black text-zinc-50 text-5xl sm:text-6xl lg:text-7xl tracking-tighter leading-[0.95]">
-            One ERP. <br />
+            {hero.title_line_1 || "One Platform."}
+            <br />
             <AnimatePresence mode="wait">
               <motion.span
                 key={active.id}
@@ -33,7 +35,7 @@ export default function MorphingHero() {
                 className="inline-block"
                 style={{ color: active.accent }}
               >
-                Eight commands.
+                {hero.title_line_2 || "Every Process."}
               </motion.span>
             </AnimatePresence>
           </h1>
@@ -45,14 +47,29 @@ export default function MorphingHero() {
               transition={{ duration: 0.3 }}
               className="mt-6 max-w-xl text-zinc-300 text-base sm:text-lg"
             >
-              <span className="font-display font-bold text-zinc-100">{active.tagline}</span>{" "}
-              {active.description}
+              <span className="font-display font-bold text-zinc-100">
+                {hero.tagline || "Your Growth, Powered by ERPion."}
+              </span>{" "}
+              {hero.subtitle ||
+                "Automate operations, cut costs, and scale faster with ERPNext, AI agents, and custom business apps — all in one place."}
             </motion.p>
           </AnimatePresence>
 
+          {/* Trust badges */}
+          <div className="mt-6 flex flex-wrap gap-2">
+            {(hero.badges || []).map((b) => (
+              <span
+                key={b}
+                className="font-mono-tight text-[10px] tracking-widest text-zinc-300 border border-white/10 px-2.5 py-1.5"
+              >
+                ✓ {b}
+              </span>
+            ))}
+          </div>
+
           <div className="mt-10">
             <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">
-              // SELECT YOUR DOMAIN — UI MORPHS LIVE
+              // SELECT YOUR ERPNEXT MODULE — UI MORPHS LIVE
             </div>
             <CategorySelector />
           </div>
@@ -64,19 +81,18 @@ export default function MorphingHero() {
               className="font-mono-tight text-[11px] uppercase tracking-widest px-5 py-3 transition-transform hover:-translate-y-[1px]"
               style={{ backgroundColor: active.accent, color: "#09090b" }}
             >
-              Book a 30-min Demo →
+              {hero.cta_primary || "Get Started Today"} →
             </Link>
             <Link
-              to="/modules"
+              to="/contact"
               data-testid="hero-cta-modules"
               className="font-mono-tight text-[11px] uppercase tracking-widest px-5 py-3 border border-white/15 text-zinc-200 hover:border-white/40 transition-colors"
             >
-              Explore Modules
+              {hero.cta_secondary || "Schedule Demo"}
             </Link>
           </div>
         </div>
 
-        {/* Right side: morphing visual + metrics */}
         <div className="lg:col-span-5">
           <AnimatePresence mode="wait">
             <motion.div
@@ -91,7 +107,7 @@ export default function MorphingHero() {
           </AnimatePresence>
 
           <div className="mt-4 grid grid-cols-3 gap-2">
-            {active.metrics.map((m) => (
+            {(active.metrics || []).map((m) => (
               <motion.div
                 key={m.label}
                 initial={{ opacity: 0, y: 6 }}

@@ -3,18 +3,18 @@ import { useParams, Link, useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useCategory } from "../context/CategoryContext";
 import CategoryVisual from "../components/CategoryVisual";
-import { CATEGORIES } from "../data/categories";
 
 export default function ModulePage() {
   const { id } = useParams();
-  const { setActiveId, active } = useCategory();
+  const { setActiveId, active, categories } = useCategory();
   const navigate = useNavigate();
 
   useEffect(() => {
-    const found = CATEGORIES.find((c) => c.id === id);
+    if (!categories || categories.length === 0) return;
+    const found = categories.find((c) => c.id === id);
     if (!found) navigate("/modules", { replace: true });
     else setActiveId(id);
-  }, [id, navigate, setActiveId]);
+  }, [id, navigate, setActiveId, categories]);
 
   return (
     <main data-testid={`module-page-${active.id}`} className="relative">

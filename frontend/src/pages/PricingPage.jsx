@@ -1,39 +1,12 @@
 import { Link } from "react-router-dom";
 import { useCategory } from "../context/CategoryContext";
-
-const TIERS = [
-  {
-    code: "TIER-01",
-    name: "Operator",
-    price: "$1,200",
-    period: "/mo",
-    blurb: "For single-vertical teams up to 50 seats.",
-    features: ["Any 2 modules", "50 seats included", "Standard SLA — 99.5%", "Email support"],
-    cta: "Start Operator",
-  },
-  {
-    code: "TIER-02",
-    name: "Command",
-    price: "$3,800",
-    period: "/mo",
-    blurb: "For multi-vertical mid-market — 200 seats, 4 entities.",
-    features: ["Any 5 modules", "200 seats included", "99.9% SLA", "AI Consultant unlimited", "Dedicated CSM"],
-    cta: "Choose Command",
-    highlight: true,
-  },
-  {
-    code: "TIER-03",
-    name: "Sovereign",
-    price: "Custom",
-    period: "",
-    blurb: "Enterprise & regulated industries — unlimited everything.",
-    features: ["All 8 modules", "Unlimited seats", "99.998% SLA", "Private cloud / on-prem", "24×7 NOC"],
-    cta: "Talk to Sales",
-  },
-];
+import { useContent } from "../hooks/useContent";
 
 export default function PricingPage() {
   const { active } = useCategory();
+  const { content } = useContent();
+  const tiers = content?.pricing_tiers || [];
+
   return (
     <main data-testid="pricing-page" className="mx-auto max-w-7xl px-6 py-16">
       <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// PRICING.MATRIX</div>
@@ -45,9 +18,9 @@ export default function PricingPage() {
       </p>
 
       <div className="grid md:grid-cols-3 gap-4 mt-12">
-        {TIERS.map((t) => (
+        {tiers.map((t) => (
           <div
-            key={t.code}
+            key={t.id || t.code}
             data-testid={`pricing-${t.name.toLowerCase()}`}
             className="relative border bg-zinc-900/30 p-7"
             style={{
@@ -67,13 +40,16 @@ export default function PricingPage() {
             <div className="font-display font-bold text-3xl mt-2 tracking-tight">{t.name}</div>
             <p className="text-sm text-zinc-400 mt-2">{t.blurb}</p>
             <div className="mt-6 flex items-baseline gap-1">
-              <span className="font-display font-black text-5xl tracking-tighter" style={{ color: t.highlight ? active.accent : "#fafafa" }}>
+              <span
+                className="font-display font-black text-5xl tracking-tighter"
+                style={{ color: t.highlight ? active.accent : "#fafafa" }}
+              >
                 {t.price}
               </span>
               <span className="font-mono-tight text-xs text-zinc-500">{t.period}</span>
             </div>
             <ul className="mt-6 space-y-2">
-              {t.features.map((f) => (
+              {(t.features || []).map((f) => (
                 <li key={f} className="flex gap-3 text-sm text-zinc-300">
                   <span className="mt-2 h-1.5 w-1.5 shrink-0" style={{ backgroundColor: active.accent }} />
                   {f}
