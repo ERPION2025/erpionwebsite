@@ -9,7 +9,7 @@ export default function Testimonials() {
 
   return (
     <section data-testid="testimonials" className="mx-auto max-w-7xl px-6 py-20">
-      <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">// FIELD.REPORTS</div>
+      <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">FIELD REPORTS</div>
       <h2 className="font-display text-4xl sm:text-5xl font-black tracking-tighter">
         From operators who run real P&Ls.
       </h2>

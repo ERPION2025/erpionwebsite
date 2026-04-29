@@ -35,7 +35,7 @@ const Frame = ({ children, color }) => (
       style={{ background: `radial-gradient(60% 60% at 50% 50%, ${color}22 0%, transparent 70%)` }}
     />
     <div className="absolute top-3 left-3 right-3 flex items-center justify-between font-mono-tight text-[10px] tracking-widest text-zinc-500">
-      <span>// VISUAL.STREAM</span>
+      <span>VISUAL STREAM</span>
       <span style={{ color }}>● LIVE</span>
     </div>
     <div className="absolute inset-0 grid place-items-center p-10">{children}</div>

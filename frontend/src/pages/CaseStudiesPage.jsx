@@ -35,22 +35,22 @@ const STORIES = [
     cat: "logistics",
   },
   {
-    id: "bharat-textiles",
-    company: "Bharat Textiles",
-    sector: "AFS",
-    headline: "Style master to retail floor — stitched together, finally.",
-    pull: "Season hit-rate jumped 31% in our first AW collection on NexusERP.",
+    id: "global-care",
+    company: "Global Care Electronics",
+    sector: "After Sales / CRM",
+    headline: "10K tickets / month, one queue. NPS jumped from +18 to +62.",
+    pull: "Customer queries, returns, replacements and renewals — all unified. Our CSAT is the highest it's ever been.",
     metrics: [
-      { l: "SEASON HIT", v: "+31%" }, { l: "LAUNCH SPEED", v: "1.6x" }, { l: "RETURNS", v: "-18%" },
+      { l: "TICKETS", v: "98% resolved" }, { l: "FCR", v: "84%" }, { l: "NPS", v: "+62" },
     ],
-    cat: "afs",
+    cat: "after-sales",
   },
 ];
 
 export default function CaseStudiesPage() {
   return (
     <main data-testid="case-studies-page" className="mx-auto max-w-7xl px-6 py-16">
-      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// FIELD.REPORTS</div>
+      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">FIELD REPORTS</div>
       <h1 className="font-display font-black text-5xl sm:text-6xl tracking-tighter mt-2">
         Operators winning real fights.
       </h1>

@@ -5,6 +5,7 @@ import { Toaster } from "sonner";
 import { CategoryProvider } from "./context/CategoryContext";
 import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
+import FloatingNexus from "./components/FloatingNexus";
 
 import HomePage from "./pages/HomePage";
 import ServicesPage from "./pages/ServicesPage";
@@ -15,6 +16,7 @@ import PricingPage from "./pages/PricingPage";
 import CaseStudiesPage from "./pages/CaseStudiesPage";
 import ContactPage from "./pages/ContactPage";
 import DemoPage from "./pages/DemoPage";
+import NexusPage from "./pages/NexusPage";
 import AdminPage from "./pages/AdminPage";
 
 function App() {
@@ -33,8 +35,10 @@ function App() {
             <Route path="/case-studies" element={<CaseStudiesPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/demo" element={<DemoPage />} />
+            <Route path="/nexus" element={<NexusPage />} />
             <Route path="/admin" element={<AdminPage />} />
           </Routes>
+          <FloatingNexus />
           <Footer />
           <Toaster position="top-right" theme="dark" richColors />
         </BrowserRouter>

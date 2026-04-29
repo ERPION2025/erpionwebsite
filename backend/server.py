@@ -89,14 +89,14 @@ DEFAULT_CONTENT: Dict[str, Any] = {
         "legal_name": "ERPion Technologies Pvt Ltd",
         "short": "ERPion",
         "mark": "ER",
-        "tagline_short": "ERPNext, AI & Custom Apps — One Platform.",
+        "tagline_short": "ERP, AI & Custom Apps — One Platform.",
     },
     "hero": {
-        "kicker": "// ERPNEXT • FRAPPE CLOUD • AI WORKFLOWS",
+        "kicker": "ERP • CLOUD • AI WORKFLOWS",
         "title_line_1": "One Platform.",
         "title_line_2": "Every Process.",
         "tagline": "Your Growth, Powered by ERPion.",
-        "subtitle": "Automate operations, cut costs, and scale faster with ERPNext, AI agents, and custom business apps — all in one place.",
+        "subtitle": "Automate operations, cut costs, and scale faster with ERP, AI agents, and custom business apps — all in one place.",
         "cta_primary": "Get Started Today",
         "cta_secondary": "Schedule Demo",
         "badges": [
@@ -110,10 +110,10 @@ DEFAULT_CONTENT: Dict[str, Any] = {
         {
             "id": "erp-modules",
             "code": "SVC-01",
-            "title": "Custom-Built ERPNext Modules",
-            "summary": "Custom ERPNext modules tailored to your industry — e-commerce syncs, manufacturing, construction, logistics — for streamlined workflows, scalability and cost savings.",
+            "title": "Custom-Built ERP Modules",
+            "summary": "Custom ERP modules tailored to your industry — e-commerce syncs, manufacturing, construction, logistics — for streamlined workflows, scalability and cost savings.",
             "bullets": [
-                "Industry-Specific ERPNext Solutions",
+                "Industry-Specific ERP Solutions",
                 "Extend existing functionality",
                 "Custom Workflows & Approvals",
                 "Marketplace & API Integrations",
@@ -124,7 +124,7 @@ DEFAULT_CONTENT: Dict[str, Any] = {
             "id": "data-migration",
             "code": "SVC-02",
             "title": "Seamless Data Migration",
-            "summary": "Move financials, operations and customer data from legacy systems into ERPNext — with full accuracy, compliance and zero business disruption.",
+            "summary": "Move financials, operations and customer data from legacy systems into ERP — with full accuracy, compliance and zero business disruption.",
             "bullets": [
                 "Secure Financial & Operational records",
                 "Zero downtime migrations",
@@ -137,9 +137,9 @@ DEFAULT_CONTENT: Dict[str, Any] = {
             "id": "training-support",
             "code": "SVC-03",
             "title": "Endless Training & 24/7 Support",
-            "summary": "Empower your team with hands-on ERPNext training and round-the-clock expert support across Accounting, Operations and IT.",
+            "summary": "Empower your team with hands-on ERP training and round-the-clock expert support across Accounting, Operations and IT.",
             "bullets": [
-                "Hands-on ERPNext training",
+                "Hands-on ERP training",
                 "Documentation, playbooks & process guides",
                 "24/7 expert support",
                 "Dedicated channels per function",
@@ -150,7 +150,7 @@ DEFAULT_CONTENT: Dict[str, Any] = {
             "id": "hosting-maintenance",
             "code": "SVC-04",
             "title": "Hosting, Monitoring & Maintenance",
-            "summary": "Reliable, scalable cloud hosting for ERPNext (Frappe Cloud + private cloud) with real-time monitoring, automated backups and continuous updates.",
+            "summary": "Reliable, scalable cloud hosting for ERP with real-time monitoring, automated backups and continuous updates.",
             "bullets": [
                 "High Availability (HA) setup",
                 "Performance optimization",
@@ -189,7 +189,7 @@ DEFAULT_CONTENT: Dict[str, Any] = {
             "id": "ai-workflows",
             "code": "SVC-07",
             "title": "AI Workflows & Custom Integrations",
-            "summary": "Embed AI agents (Claude, GPT, Gemini) directly into your ERPNext workflows — auto-classifying invoices, drafting RFQs, predicting demand and more.",
+            "summary": "Embed AI agents (Claude, GPT, Gemini) directly into your ERP, OMS or IMS workflows — auto-classifying invoices, drafting RFQs, predicting demand and more.",
             "bullets": [
                 "AI-powered approvals & RPA",
                 "Marketplace & courier integrations",
@@ -202,13 +202,13 @@ DEFAULT_CONTENT: Dict[str, Any] = {
     "modules": [
         {"id": "manufacturing", "code": "MFG-01", "name": "Manufacturing", "accent": "#f59e0b",
          "tagline": "Forge throughput. Eliminate downtime.",
-         "description": "ERPNext Manufacturing — production planning, BOM, MRP, shop floor control, OEE telemetry and predictive maintenance.",
+         "description": "ERP Manufacturing — production planning, BOM, MRP, shop floor control, OEE telemetry and predictive maintenance.",
          "metrics": [{"label": "OEE LIFT", "value": "+27%"}, {"label": "DOWNTIME", "value": "-41%"}, {"label": "WIP TURNS", "value": "3.8x"}],
          "features": ["Production Planning", "MRP / BOM", "Shop Floor Control", "Quality & SPC", "Preventive Maintenance"],
          "visual": "gears"},
         {"id": "scm", "code": "SCM-02", "name": "Supply Chain", "accent": "#34d399",
          "tagline": "Sense demand. Move inventory like a fluid.",
-         "description": "Demand sensing, multi-echelon optimization and supplier collaboration — built on ERPNext Stock & Buying.",
+         "description": "Demand sensing, multi-echelon optimization and supplier collaboration — built on ERP Stock & Buying.",
          "metrics": [{"label": "STOCKOUTS", "value": "-62%"}, {"label": "FORECAST", "value": "94.1%"}, {"label": "LEAD TIME", "value": "-19d"}],
          "features": ["Demand Planning", "Supplier Collab", "Inventory Optimization", "Warehouse Mgmt", "Distribution"],
          "visual": "network"},
@@ -220,13 +220,13 @@ DEFAULT_CONTENT: Dict[str, Any] = {
          "visual": "pipeline"},
         {"id": "accounts", "code": "FIN-04", "name": "Accounts & Finance", "accent": "#22d3ee",
          "tagline": "Close in days, not weeks.",
-         "description": "ERPNext multi-entity GL, AP/AR, taxation and live cashflow dashboards. Audit-ready every minute.",
+         "description": "ERP multi-entity GL, AP/AR, taxation and live cashflow dashboards. Audit-ready every minute.",
          "metrics": [{"label": "MONTH-CLOSE", "value": "3.2d"}, {"label": "TAX RECON", "value": "100%"}, {"label": "DSO", "value": "-22d"}],
          "features": ["General Ledger", "AP / AR", "GST / Tax", "Multi-entity Consolidation", "Cashflow"],
          "visual": "ledger"},
         {"id": "hr", "code": "HCM-05", "name": "Human Resources", "accent": "#ec4899",
          "tagline": "Hire, grow, retain — at scale.",
-         "description": "ERPNext HR & Payroll — recruitment, onboarding, payroll, attendance and continuous performance for distributed workforces.",
+         "description": "ERP HR & Payroll — recruitment, onboarding, payroll, attendance and continuous performance for distributed workforces.",
          "metrics": [{"label": "TIME-TO-HIRE", "value": "-44%"}, {"label": "ATTRITION", "value": "-18%"}, {"label": "PAYROLL ERR", "value": "0.04%"}],
          "features": ["Recruitment", "Onboarding", "Payroll", "Performance", "Learning"],
          "visual": "people"},
@@ -242,12 +242,12 @@ DEFAULT_CONTENT: Dict[str, Any] = {
          "metrics": [{"label": "SLA HIT", "value": "99.1%"}, {"label": "INCIDENTS", "value": "-37%"}, {"label": "MTTR", "value": "11m"}],
          "features": ["KPI Dashboards", "SLA Monitoring", "Project Mgmt", "Process Automation", "Alerts"],
          "visual": "console"},
-        {"id": "afs", "code": "AFS-08", "name": "Apparel / Footwear", "accent": "#fda4af",
-         "tagline": "Style master to retail floor — stitched together.",
-         "description": "AFS-specific style master, size/color matrix, seasonal planning, costing and retail allocation — soft-goods calibrated.",
-         "metrics": [{"label": "SEASON HIT", "value": "+31%"}, {"label": "MARKDOWN", "value": "-24%"}, {"label": "STYLE LAUNCH", "value": "1.6x"}],
-         "features": ["Style Master", "Size/Color Matrix", "Seasonal Plan", "Costing", "Retail Allocation"],
-         "visual": "fabric"},
+        {"id": "after-sales", "code": "ASM-08", "name": "After Sales / CRM", "accent": "#fda4af",
+         "tagline": "Every ticket. Every return. Every renewal.",
+         "description": "Complete after-sales CRM — customer queries, order processing, returns/RMA, inventory adjustments, ticketing and renewals. One queue. One source of truth.",
+         "metrics": [{"label": "TICKETS RESOLVED", "value": "98%"}, {"label": "FIRST-CONTACT", "value": "84%"}, {"label": "NPS", "value": "+62"}],
+         "features": ["Customer Query Handling", "Order Processing", "Returns / RMA", "Inventory Adjustments", "Ticket Management", "Renewals"],
+         "visual": "people"},
     ],
     "industries": [
         {
@@ -260,7 +260,7 @@ DEFAULT_CONTENT: Dict[str, Any] = {
         {
             "id": "construction",
             "title": "Construction & Real Estate",
-            "summary": "Manage multiple projects, contractors, vendors, budgets, timelines and compliance from a single ERPNext spine — no more spreadsheet chaos.",
+            "summary": "Manage multiple projects, contractors, vendors, budgets, timelines and compliance from a single ERP spine — no more spreadsheet chaos.",
             "outcomes": ["Project & cost control", "Vendor & subcontractor mgmt", "RERA / compliance ready"],
             "accent": "#f59e0b",
         },
@@ -279,6 +279,20 @@ DEFAULT_CONTENT: Dict[str, Any] = {
             "accent": "#ef4444",
         },
     ],
+    "integrations": {
+        "title": "Integrated with the tools you already run.",
+        "subtitle": "We've built native connectors and live integrations with ZOHO, Unicommerce, Eshipz and 40+ third-party platforms — so your data, orders and tickets stay in sync without manual exports.",
+        "items": [
+            {"id": "zoho", "name": "ZOHO", "category": "CRM / Books / Inventory", "summary": "Full ZOHO environment integration — CRM, Books, Inventory and Desk.", "accent": "#ef4444"},
+            {"id": "unicommerce", "name": "Unicommerce", "category": "Order & Inventory", "summary": "Multi-marketplace order orchestration & inventory sync.", "accent": "#34d399"},
+            {"id": "eshipz", "name": "Eshipz", "category": "Shipping Aggregator", "summary": "Multi-courier shipping engine with rate calc + tracking.", "accent": "#3b82f6"},
+            {"id": "marketplaces", "name": "Marketplaces", "category": "Amazon / Flipkart / Shopify", "summary": "Two-way listing, inventory & order sync across channels.", "accent": "#f59e0b"},
+            {"id": "couriers", "name": "Couriers", "category": "Shiprocket / Delhivery / Bluedart", "summary": "Last-mile courier APIs with live tracking & RTO control.", "accent": "#22d3ee"},
+            {"id": "payments", "name": "Payments", "category": "Razorpay / Stripe / PayU", "summary": "Multi-gateway payments with auto-reconciliation.", "accent": "#a78bfa"},
+            {"id": "tax", "name": "Tax & Compliance", "category": "GST / e-Invoice / e-Way", "summary": "Auto e-invoice and e-way bill generation.", "accent": "#ec4899"},
+            {"id": "custom-apis", "name": "Custom APIs", "category": "REST / GraphQL / Webhooks", "summary": "Anything else? We'll build the connector.", "accent": "#fda4af"},
+        ],
+    },
     "methodology": [
         {"step": 1, "title": "Plan & Prepare", "summary": "Discovery, pre-planning, structured kickoff to align goals & expectations."},
         {"step": 2, "title": "Design & Strategize", "summary": "Business analysis, fit-gap study and high-level system design."},
@@ -287,27 +301,33 @@ DEFAULT_CONTENT: Dict[str, Any] = {
         {"step": 5, "title": "Go Live & Scale", "summary": "Deployment, continuous support and long-term optimization."},
     ],
     "testimonials": [
-        {"id": "t1", "quote": "ERPion migrated our 11-system stack to ERPNext in 7 months. Month-end close went from 14 days to 3.", "name": "Aarti Mehrotra", "role": "CFO, Polaris Industries"},
-        {"id": "t2", "quote": "Their AI workflows auto-classify 92% of our vendor invoices. We don't open SAP anymore.", "name": "Lukas Bauer", "role": "VP Operations, Hangar Forge"},
+        {"id": "t1", "quote": "ERPion migrated our 11-system stack to ERP in 7 months. Month-end close went from 14 days to 3.", "name": "Aarti Mehrotra", "role": "CFO, Polaris Industries"},
+        {"id": "t2", "quote": "Their AI workflows auto-classify 92% of our vendor invoices. We don't open the legacy system anymore.", "name": "Lukas Bauer", "role": "VP Operations, Hangar Forge"},
         {"id": "t3", "quote": "Stockouts dropped 62% in our first peak season. ERPion's demand sensing paid for the deal.", "name": "Priya Raghavan", "role": "Head of SCM, Northbloom Retail"},
     ],
     "pricing_tiers": [
         {"id": "starter", "code": "TIER-01", "name": "Starter", "price": "₹49,000", "period": "/mo",
-         "blurb": "ERPNext on Frappe Cloud + 1 service pillar. Up to 25 users.",
-         "features": ["ERPNext Standard", "1 service pillar", "Email support", "Standard SLA — 99.5%"],
+         "blurb": "Cloud-hosted ERP + 1 service pillar. Unlimited user licenses included.",
+         "features": ["ERP Standard build", "1 service pillar", "Unlimited user licenses", "Email support", "99.5% SLA"],
          "cta": "Start with Starter", "highlight": False},
         {"id": "growth", "code": "TIER-02", "name": "Growth", "price": "₹1,49,000", "period": "/mo",
-         "blurb": "Multi-module ERPNext + 3 services + AI workflows. Up to 100 users.",
-         "features": ["Up to 4 ERPNext modules", "3 service pillars", "AI workflow agents", "99.9% SLA", "Dedicated CSM"],
+         "blurb": "Multi-module ERP + OMS/IMS + 3 services + AI workflows. Unlimited users.",
+         "features": ["Up to 4 ERP modules", "OMS / IMS add-ons", "3 service pillars", "AI workflow agents", "99.9% SLA", "Dedicated CSM"],
          "cta": "Choose Growth", "highlight": True},
         {"id": "enterprise", "code": "TIER-03", "name": "Enterprise", "price": "Custom", "period": "",
-         "blurb": "Full ERPNext + every service + private cloud / on-prem.",
+         "blurb": "Full ERP + every service + private cloud / on-prem. Unlimited users.",
          "features": ["All 8 modules", "All service pillars", "Private cloud / on-prem", "99.998% SLA", "24x7 NOC"],
          "cta": "Talk to Sales", "highlight": False},
     ],
     "contact": {
-        "address_lines": ["123 Business District", "Mumbai, Maharashtra 400001", "India"],
-        "phones": ["+91 9770417301"],
+        "address_lines": [
+            "Ground, 2nd & 3rd Floor",
+            "Tejaswini Housing Society, Plot no 41 & 42",
+            "Tejaswini Ln 2, next to Medipoint Hospital",
+            "Opposite Bank of Baroda ATM, Shambhu Vihar Society",
+            "Aundh Gaon, Aundh, Pune, Maharashtra 411067",
+        ],
+        "phones": ["+91 8855919424"],
         "emails": ["info@erpion.in", "sales@erpion.in"],
         "hours": ["Monday – Saturday: 9:00 AM – 7:00 PM (IST)", "Sunday: Closed"],
     },
@@ -324,10 +344,12 @@ async def get_section(name: str) -> Any:
     doc = await db.site_content.find_one({"section": name}, {"_id": 0})
     if doc:
         return doc.get("data")
-    # auto-seed
     default = DEFAULT_CONTENT.get(name)
     if default is not None:
-        await db.site_content.insert_one({"section": name, "data": default, "updated_at": datetime.now(timezone.utc).isoformat()})
+        await db.site_content.insert_one({
+            "section": name, "data": default,
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+        })
     return default
 
 
@@ -339,24 +361,30 @@ async def set_section(name: str, data: Any):
     )
 
 
-def system_prompt(category: Optional[str], modules: Optional[List[Dict]] = None) -> str:
+def system_prompt(category: Optional[str]) -> str:
     base = (
-        "You are NEXUS, the AI Business Consultant for ERPion Technologies Pvt Ltd — an ERPNext (Frappe Cloud) "
-        "implementation partner offering custom ERPNext modules, data migration, hosting, training, process "
-        "re-engineering, bookkeeping and AI-workflow integrations. Your job: in 3-6 short crisp lines, recommend "
-        "which ERPNext modules and ERPion services to deploy for the user's stated business problem. "
-        "Use a confident, technical, executive tone. End with a one-line CTA inviting them to book a demo "
-        "(info@erpion.in or +91 9770417301). Avoid markdown headings; use short bullet dashes."
+        "You are NEXUS, the AI Software Consultant for ERPion Technologies Pvt Ltd. "
+        "We deliver custom software for businesses — ERP (cloud-hosted, unlimited user licenses), "
+        "OMS (Order Management Systems), IMS (Inventory Management Systems), CRM, after-sales support platforms, "
+        "AI workflow agents, and bespoke business apps. We also offer native integrations with ZOHO, Unicommerce, "
+        "Eshipz, marketplaces (Amazon, Flipkart, Shopify), couriers (Shiprocket, Delhivery, Bluedart) and "
+        "custom REST/GraphQL APIs. "
+        "Your job: in 3-6 short crisp lines, listen to the user's business problem and recommend the right "
+        "category of software (ERP / OMS / IMS / CRM / Custom AI workflow / Integration). "
+        "If they need ERP, recommend our ERP modules. If their problem is lighter (just orders, just inventory, "
+        "just customer support, just a marketplace integration), recommend OMS / IMS / CRM / Integration instead "
+        "— do NOT push ERP when it isn't needed. End with a one-line CTA inviting them to book a demo "
+        "(info@erpion.in or +91 8855919424). Use short bullet dashes, no markdown headings."
     )
     cat_map = {
-        "manufacturing": "ERPNext Manufacturing — production, BOM, MRP, shop floor, OEE.",
-        "scm": "ERPNext Stock & Buying — demand planning, inventory, supplier collab.",
-        "p2p": "ERPNext Procurement — sourcing, PO, GRN, three-way match, vendor portal.",
-        "accounts": "ERPNext Accounts — GL, AP, AR, GST, multi-entity, cashflow.",
-        "hr": "ERPNext HR & Payroll — recruitment, onboarding, payroll, performance.",
-        "logistics": "ERPNext Logistics + courier APIs — fleet, route, last-mile, tracking.",
-        "operations": "ERPNext Operations & Projects — KPIs, SLAs, automation, alerts.",
-        "afs": "ERPNext AFS — style master, size/color, seasonal planning, retail allocation.",
+        "manufacturing": "ERP Manufacturing — production, BOM, MRP, shop floor, OEE.",
+        "scm": "ERP Stock & Buying — demand planning, inventory, supplier collab.",
+        "p2p": "ERP Procurement — sourcing, PO, GRN, three-way match, vendor portal.",
+        "accounts": "ERP Accounts — GL, AP, AR, GST, multi-entity, cashflow.",
+        "hr": "ERP HR & Payroll — recruitment, onboarding, payroll, performance.",
+        "logistics": "ERP Logistics + courier APIs — fleet, route, last-mile, tracking.",
+        "operations": "ERP Operations & Projects — KPIs, SLAs, automation, alerts.",
+        "after-sales": "After-Sales / CRM — query handling, order processing, returns, tickets, renewals.",
     }
     if category and category in cat_map:
         base += f" The user is currently focused on: {cat_map[category]}"
@@ -372,7 +400,6 @@ async def root():
 
 @api_router.get("/content")
 async def get_all_content():
-    """Return all content sections in one call."""
     out: Dict[str, Any] = {}
     for key in DEFAULT_CONTENT.keys():
         out[key] = await get_section(key)

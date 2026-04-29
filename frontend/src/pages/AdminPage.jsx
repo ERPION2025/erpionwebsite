@@ -131,6 +131,15 @@ const SCHEMAS = {
       { key: "hours", label: "Hours", type: "list-strings" },
     ],
   },
+  integrations: {
+    label: "Integrations",
+    type: "object",
+    fields: [
+      { key: "title", label: "Section Title", type: "text" },
+      { key: "subtitle", label: "Section Subtitle", type: "textarea" },
+      { key: "items", label: "Integration Items (id|name|category|summary|accent)", type: "list-kv", keys: ["id", "name", "category", "summary", "accent"] },
+    ],
+  },
   stats: {
     label: "Stats Band",
     type: "list",
@@ -185,7 +194,7 @@ export default function AdminPage() {
   if (!authed) {
     return (
       <main data-testid="admin-login" className="mx-auto max-w-md px-6 py-24">
-        <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// ADMIN.AUTH</div>
+        <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">ADMIN AUTH</div>
         <h1 className="font-display font-black text-4xl tracking-tighter mt-2">Restricted.</h1>
         <p className="text-zinc-400 mt-2">Enter admin password to manage site content & view leads.</p>
         <form onSubmit={(e) => { e.preventDefault(); tryLogin(pwd); }} className="mt-8 space-y-3">
@@ -218,7 +227,7 @@ export default function AdminPage() {
     <main data-testid="admin-page" className="mx-auto max-w-7xl px-6 py-12">
       <div className="flex items-center justify-between flex-wrap gap-4">
         <div>
-          <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// CMS.CONTROL</div>
+          <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">CMS CONTROL</div>
           <h1 className="font-display font-black text-4xl tracking-tighter mt-1">ERPion Admin</h1>
         </div>
         <button
@@ -294,7 +303,7 @@ function LeadsTab({ pwd }) {
           <tbody>
             {loading && <tr><td colSpan={7} className="px-4 py-10 text-center text-zinc-500 font-mono-tight">// LOADING…</td></tr>}
             {!loading && leads.length === 0 && (
-              <tr><td colSpan={7} className="px-4 py-10 text-center text-zinc-500 font-mono-tight">// NO LEADS YET</td></tr>
+              <tr><td colSpan={7} className="px-4 py-10 text-center text-zinc-500 font-mono-tight">NO LEADS YET</td></tr>
             )}
             {leads.map((l) => (
               <tr key={l.id} data-testid={`lead-row-${l.id}`} className="border-t border-white/5 hover:bg-zinc-900/40">
@@ -334,7 +343,7 @@ function ContentEditor({ section, pwd }) {
   }, [draft, content, section]);
 
   if (!schema) return <div className="text-zinc-400">No schema</div>;
-  if (draft === null) return <div className="text-zinc-400 font-mono-tight text-sm">// LOADING…</div>;
+  if (draft === null) return <div className="text-zinc-400 font-mono-tight text-sm">LOADING…</div>;
 
   const onSave = async () => {
     setSaving(true);

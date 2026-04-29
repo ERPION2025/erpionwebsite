@@ -6,7 +6,7 @@ import { useContent } from "../hooks/useContent";
 const links = [
   { to: "/", label: "Home" },
   { to: "/services", label: "Services" },
-  { to: "/modules", label: "ERPNext" },
+  { to: "/modules", label: "Modules" },
   { to: "/industries", label: "Industries" },
   { to: "/pricing", label: "Pricing" },
   { to: "/contact", label: "Contact" },
@@ -33,7 +33,7 @@ export default function Navigation() {
           </div>
           <div className="leading-none">
             <div className="font-display font-bold text-zinc-50 text-lg tracking-tighter">{brand.name}</div>
-            <div className="font-mono-tight text-[9px] text-zinc-500">// ERPNEXT • AI • CUSTOM APPS</div>
+            <div className="font-mono-tight text-[9px] text-zinc-500">ERP • AI • CUSTOM APPS</div>
           </div>
         </Link>
 

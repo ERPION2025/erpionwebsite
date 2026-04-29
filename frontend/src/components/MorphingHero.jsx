@@ -19,7 +19,7 @@ export default function MorphingHero() {
         <div className="lg:col-span-7 flex flex-col justify-center">
           <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500 mb-6 flex items-center gap-3">
             <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: active.accent }} />
-            {hero.kicker || "// ERPNEXT • FRAPPE CLOUD • AI WORKFLOWS"}
+            {hero.kicker || "ERP • CLOUD • AI WORKFLOWS"}
           </div>
 
           <h1 className="font-display font-black text-zinc-50 text-5xl sm:text-6xl lg:text-7xl tracking-tighter leading-[0.95]">
@@ -69,7 +69,7 @@ export default function MorphingHero() {
 
           <div className="mt-10">
             <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">
-              // SELECT YOUR ERPNEXT MODULE — UI MORPHS LIVE
+              SELECT YOUR ERP MODULE — UI MORPHS LIVE
             </div>
             <CategorySelector />
           </div>

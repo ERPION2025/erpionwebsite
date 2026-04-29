@@ -16,7 +16,7 @@ export default function AIConsoleTerminal() {
     {
       role: "assistant",
       content:
-        "SYSTEM ONLINE. I am NEXUS — your ERP business consultant. Describe your business challenge and I will recommend the right modules.",
+        "SYSTEM ONLINE. I am NEXUS — your software consultant. Tell me your business problem and I'll recommend the right solution: ERP, OMS, IMS, CRM, ZOHO/marketplace integration, or a custom AI workflow.",
     },
   ]);
   const [input, setInput] = useState("");
@@ -52,9 +52,9 @@ export default function AIConsoleTerminal() {
   };
 
   const suggestions = [
-    "We're losing 12% to stockouts every quarter — what should we deploy first?",
-    "Need to close books in under 5 days across 4 entities. Where do we start?",
-    "Shop floor downtime is killing us. Which modules?",
+    "We just need an order management system, not a full ERP. What do you suggest?",
+    "We're losing 12% to stockouts every quarter — IMS or full ERP?",
+    "We use ZOHO Books today. Can you integrate it with marketplaces and couriers?",
   ];
 
   return (
@@ -75,7 +75,7 @@ export default function AIConsoleTerminal() {
             />
           </div>
           <span className="font-mono-tight text-[10px] tracking-widest text-zinc-400">
-            NEXUS.CONSULT // SESSION:{sessionId.slice(0, 8)}
+            NEXUS CONSULT • SESSION {sessionId.slice(0, 8)}
           </span>
         </div>
         <span className="font-mono-tight text-[10px] tracking-widest" style={{ color: active.accent }}>

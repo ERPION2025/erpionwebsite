@@ -4,7 +4,7 @@ export default function IndustriesPage() {
   return (
     <main data-testid="industries-page">
       <div className="mx-auto max-w-7xl px-6 pt-12">
-        <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// INDUSTRIES</div>
+        <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">INDUSTRIES</div>
         <h1 className="font-display font-black text-5xl sm:text-6xl tracking-tighter mt-2">
           Industry-specific ERPNext.
         </h1>

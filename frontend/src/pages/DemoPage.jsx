@@ -3,7 +3,7 @@ import LeadForm from "../components/LeadForm";
 export default function DemoPage() {
   return (
     <main data-testid="demo-page" className="mx-auto max-w-5xl px-6 py-16">
-      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// DEMO.REQUEST</div>
+      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">DEMO REQUEST</div>
       <h1 className="font-display font-black text-5xl sm:text-6xl tracking-tighter mt-2">
         30 minutes. Live system. Your data.
       </h1>

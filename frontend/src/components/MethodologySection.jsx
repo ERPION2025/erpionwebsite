@@ -10,12 +10,12 @@ export default function MethodologySection() {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-20" data-testid="methodology-section">
-      <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">// 006 / IMPLEMENTATION.PATH</div>
+      <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">IMPLEMENTATION PATH</div>
       <h2 className="font-display text-4xl sm:text-5xl font-black tracking-tighter">
         Steps for Successful Implementation.
       </h2>
       <p className="text-zinc-400 mt-3 max-w-2xl">
-        Our proven methodology ensures smooth ERPNext rollout tailored to your business.
+        Our proven methodology ensures smooth ERP rollout tailored to your business.
       </p>
 
       <div className="mt-12 relative">

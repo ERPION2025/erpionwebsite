@@ -23,7 +23,7 @@ export default function ModulePage() {
       <section className="mx-auto max-w-7xl px-6 pt-16 pb-20 grid lg:grid-cols-12 gap-10">
         <div className="lg:col-span-7">
           <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500 mb-4">
-            // MODULE / <span style={{ color: active.accent }}>{active.code}</span>
+            MODULE • <span style={{ color: active.accent }}>{active.code}</span>
           </div>
           <motion.h1
             initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}
@@ -44,7 +44,7 @@ export default function ModulePage() {
           </div>
 
           <div className="mt-10">
-            <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">// CAPABILITIES</div>
+            <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">CAPABILITIES</div>
             <div className="grid sm:grid-cols-2 gap-2">
               {active.features.map((f, i) => (
                 <motion.div

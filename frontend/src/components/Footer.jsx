@@ -26,17 +26,17 @@ export default function Footer() {
           </p>
         </div>
         <div>
-          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">// PRODUCT</div>
+          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">PRODUCT</div>
           <ul className="space-y-2 text-sm text-zinc-300">
             <li><Link to="/services" className="hover:text-zinc-50">Services</Link></li>
-            <li><Link to="/modules" className="hover:text-zinc-50">ERPNext Modules</Link></li>
+            <li><Link to="/modules" className="hover:text-zinc-50">ERP Modules</Link></li>
             <li><Link to="/industries" className="hover:text-zinc-50">Industries</Link></li>
             <li><Link to="/pricing" className="hover:text-zinc-50">Pricing</Link></li>
             <li><Link to="/demo" className="hover:text-zinc-50">Schedule Demo</Link></li>
           </ul>
         </div>
         <div>
-          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">// CONTACT</div>
+          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">CONTACT</div>
           <ul className="space-y-1 text-sm text-zinc-300">
             {(contact.emails || []).map((e) => <li key={e}><a href={`mailto:${e}`} className="hover:text-zinc-50">{e}</a></li>)}
             {(contact.phones || []).map((p) => <li key={p}><a href={`tel:${p}`} className="hover:text-zinc-50">{p}</a></li>)}
@@ -44,7 +44,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">// SYSTEM</div>
+          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-3">SYSTEM</div>
           <div className="flex items-center gap-2 text-sm text-zinc-300">
             <span className="h-2 w-2 rounded-full animate-pulse" style={{ backgroundColor: active.accent }} />
             All services online

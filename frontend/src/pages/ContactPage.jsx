@@ -7,7 +7,7 @@ export default function ContactPage() {
 
   return (
     <main data-testid="contact-page" className="mx-auto max-w-5xl px-6 py-16">
-      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// CONTACT.CHANNEL</div>
+      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">CONTACT</div>
       <h1 className="font-display font-black text-5xl sm:text-6xl tracking-tighter mt-2">Get in touch.</h1>
       <p className="text-zinc-400 mt-3 max-w-2xl">
         Ready to transform your business with ERPion? Tell us your domain and the bottleneck — we'll route you to the right specialist.

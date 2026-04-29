@@ -9,7 +9,7 @@ export default function PricingPage() {
 
   return (
     <main data-testid="pricing-page" className="mx-auto max-w-7xl px-6 py-16">
-      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// PRICING.MATRIX</div>
+      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">PRICING</div>
       <h1 className="font-display font-black text-5xl sm:text-6xl tracking-tighter mt-2">
         Three tiers. Eight modules. Zero surprise invoices.
       </h1>

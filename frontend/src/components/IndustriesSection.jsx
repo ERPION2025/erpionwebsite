@@ -8,7 +8,7 @@ export default function IndustriesSection() {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-20" data-testid="industries-section">
-      <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">// 005 / INDUSTRIES</div>
+      <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">INDUSTRIES</div>
       <h2 className="font-display text-4xl sm:text-5xl font-black tracking-tighter">
         Built for the industries that move the world.
       </h2>

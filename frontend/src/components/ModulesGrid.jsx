@@ -8,12 +8,13 @@ export default function ModulesGrid() {
     <section className="mx-auto max-w-7xl px-6 py-20" data-testid="modules-grid">
       <div className="flex items-end justify-between mb-10">
         <div>
-          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">// ERPNEXT.MODULE.MATRIX</div>
+          <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">ERP MODULE MATRIX</div>
           <h2 className="font-display text-4xl sm:text-5xl font-black tracking-tighter">
-            Eight ERPNext modules. <br className="hidden sm:block" /> One Frappe spine.
+            Eight ERP modules. <br className="hidden sm:block" />
+            One Cloud spine and unlimited user licenses.
           </h2>
           <p className="text-zinc-400 mt-3 max-w-2xl">
-            Every ERPNext module shares the same Frappe data fabric — no integrations, no exports, no reconciliation midnight runs.
+            Every module shares the same cloud data fabric — no integrations, no exports, no reconciliation midnight runs.
           </p>
         </div>
       </div>

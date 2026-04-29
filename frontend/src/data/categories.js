@@ -120,21 +120,21 @@ export const CATEGORIES = [
     visual: "console",
   },
   {
-    id: "afs",
-    code: "AFS-08",
-    name: "Apparel / Footwear",
+    id: "after-sales",
+    code: "ASM-08",
+    name: "After Sales / CRM",
     accent: "#fda4af",
     glow: "rgba(253, 164, 175, 0.22)",
-    tagline: "Style master to retail floor — stitched together.",
+    tagline: "Every ticket. Every return. Every renewal.",
     description:
-      "AFS-specific style master, size/color matrix, seasonal planning, costing and retail allocation, calibrated for soft goods.",
+      "Complete after-sales CRM — customer queries, order processing, returns/RMA, inventory adjustments, ticketing and renewals.",
     metrics: [
-      { label: "SEASON HIT", value: "+31%" },
-      { label: "MARKDOWN", value: "-24%" },
-      { label: "STYLE LAUNCH", value: "1.6x" },
+      { label: "TICKETS RESOLVED", value: "98%" },
+      { label: "FIRST-CONTACT", value: "84%" },
+      { label: "NPS", value: "+62" },
     ],
-    features: ["Style Master", "Size/Color Matrix", "Seasonal Plan", "Costing", "Retail Allocation"],
-    visual: "fabric",
+    features: ["Customer Queries", "Order Processing", "Returns / RMA", "Inventory Adjustments", "Ticket Mgmt", "Renewals"],
+    visual: "people",
   },
 ];
 
