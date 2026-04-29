@@ -110,10 +110,9 @@ const PipelineVisual = ({ color }) => (
         <g key={i}>
           <line x1="10" y1={y} x2="190" y2={y} stroke={color} strokeOpacity="0.25" strokeWidth="2" />
           <motion.circle
-            r="5" fill={color}
+            cx={10} cy={y} r="5" fill={color}
             animate={{ cx: [10, 190] }}
             transition={{ duration: 3 + i * 0.5, repeat: Infinity, ease: "linear", delay: i * 0.7 }}
-            cy={y}
           />
         </g>
       ))}
@@ -174,7 +173,7 @@ const RoutesVisual = ({ color }) => (
         fill="none" stroke={color} strokeOpacity="0.45" strokeWidth="2" strokeDasharray="3 4"
       />
       <motion.circle
-        r="5" fill={color}
+        cx="10" cy="160" r="5" fill={color}
         animate={{ offsetDistance: ["0%", "100%"] }}
         style={{ offsetPath: "path('M10 160 Q 50 60 100 100 T 190 40')" }}
         transition={{ duration: 4, repeat: Infinity, ease: "linear" }}

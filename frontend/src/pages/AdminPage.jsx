@@ -47,7 +47,15 @@ export default function AdminPage() {
             className="w-full bg-zinc-950 border border-white/10 px-3 py-3 text-sm text-zinc-100 focus:outline-none focus:border-white/40 font-mono-tight"
             placeholder="ADMIN PASSWORD"
           />
-          {error && <div className="text-sm text-red-400 font-mono-tight">{error}</div>}
+          {error && (
+            <div
+              data-testid="admin-error"
+              role="alert"
+              className="error border border-red-500/50 bg-red-500/10 text-red-300 font-mono-tight text-xs tracking-widest px-3 py-2"
+            >
+              ✕ {error}
+            </div>
+          )}
           <button
             data-testid="admin-login-btn"
             disabled={loading}
