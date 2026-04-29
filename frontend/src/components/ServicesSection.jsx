@@ -13,7 +13,7 @@ export default function ServicesSection() {
         Our ERPion Services.
       </h2>
       <p className="text-zinc-400 mt-3 max-w-2xl">
-        Comprehensive ERPNext + AI solutions to transform your business operations and drive sustainable growth.
+        Comprehensive ERP + AI solutions to transform your business operations and drive sustainable growth.
       </p>
 
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">

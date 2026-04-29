@@ -47,7 +47,7 @@ const SCHEMAS = {
     blank: { id: "new-service", code: "SVC-XX", title: "New Service", summary: "", bullets: [], accent: "#f59e0b" },
   },
   modules: {
-    label: "ERPNext Modules",
+    label: "ERP Modules",
     type: "list",
     item: {
       fields: [
@@ -301,7 +301,7 @@ function LeadsTab({ pwd }) {
             </tr>
           </thead>
           <tbody>
-            {loading && <tr><td colSpan={7} className="px-4 py-10 text-center text-zinc-500 font-mono-tight">// LOADING…</td></tr>}
+            {loading && <tr><td colSpan={7} className="px-4 py-10 text-center text-zinc-500 font-mono-tight">LOADING…</td></tr>}
             {!loading && leads.length === 0 && (
               <tr><td colSpan={7} className="px-4 py-10 text-center text-zinc-500 font-mono-tight">NO LEADS YET</td></tr>
             )}

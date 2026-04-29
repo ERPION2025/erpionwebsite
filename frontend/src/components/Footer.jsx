@@ -22,7 +22,7 @@ export default function Footer() {
             <div className="font-display font-bold text-zinc-50 text-lg tracking-tighter">{brand.name}</div>
           </div>
           <p className="mt-4 text-sm text-zinc-400 max-w-xs">
-            {brand.tagline_short || "ERPNext, AI & Custom Apps — One Platform."}
+            {brand.tagline_short || "ERP, AI & Custom Apps — One Platform."}
           </p>
         </div>
         <div>
@@ -56,8 +56,8 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/5">
         <div className="mx-auto max-w-7xl px-6 py-6 flex flex-col sm:flex-row gap-2 sm:justify-between sm:items-center font-mono-tight text-[10px] tracking-widest text-zinc-500 uppercase">
-          <span>© 2026 {brand.legal_name || brand.name} // ALL RIGHTS RESERVED</span>
-          <span>BUILT ON ERPNEXT • POWERED BY AI</span>
+          <span>© 2026 {brand.legal_name || brand.name} • ALL RIGHTS RESERVED</span>
+          <span>BUILT ON ERP • POWERED BY AI</span>
         </div>
       </div>
     </footer>

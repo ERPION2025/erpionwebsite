@@ -13,7 +13,7 @@ export default function IndustriesSection() {
         Built for the industries that move the world.
       </h2>
       <p className="text-zinc-400 mt-3 max-w-2xl">
-        Industry-specific ERPNext + AI deployments. Pick yours.
+        Industry-specific ERP + AI deployments. Pick yours.
       </p>
 
       <div className="grid md:grid-cols-2 gap-4 mt-10">

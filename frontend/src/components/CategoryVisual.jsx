@@ -137,7 +137,7 @@ const LedgerVisual = ({ color }) => (
         );
       })}
       <line x1="10" y1="160" x2="190" y2="160" stroke={color} strokeOpacity="0.4" />
-      <text x="14" y="178" fill={color} fontSize="9" fontFamily="monospace" letterSpacing="2">FY26 // CASHFLOW</text>
+      <text x="14" y="178" fill={color} fontSize="9" fontFamily="monospace" letterSpacing="2">FY26 CASHFLOW</text>
     </svg>
   </Frame>
 );

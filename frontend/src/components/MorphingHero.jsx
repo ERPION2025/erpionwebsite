@@ -51,7 +51,7 @@ export default function MorphingHero() {
                 {hero.tagline || "Your Growth, Powered by ERPion."}
               </span>{" "}
               {hero.subtitle ||
-                "Automate operations, cut costs, and scale faster with ERPNext, AI agents, and custom business apps — all in one place."}
+                "Automate operations, cut costs, and scale faster with ERP, AI agents, and custom business apps — all in one place."}
             </motion.p>
           </AnimatePresence>
 

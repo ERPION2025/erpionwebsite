@@ -48,7 +48,7 @@ export default function LeadForm({ source = "contact", title, subtitle }) {
 
   return (
     <form onSubmit={submit} data-testid="lead-form" className="border border-white/10 bg-zinc-900/30 p-7 space-y-4">
-      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">// {source.toUpperCase()}.FORM</div>
+      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">{source.toUpperCase()} FORM</div>
       <h2 className="font-display font-black text-3xl tracking-tighter">{title}</h2>
       {subtitle && <p className="text-zinc-400 -mt-2">{subtitle}</p>}
 

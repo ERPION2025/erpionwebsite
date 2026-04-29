@@ -5,7 +5,7 @@ const CategoryContext = createContext(null);
 
 const FALLBACK = [
   { id: "manufacturing", code: "MFG-01", name: "Manufacturing", accent: "#f59e0b",
-    tagline: "Forge throughput.", description: "ERPNext Manufacturing.",
+    tagline: "Forge throughput.", description: "ERP Manufacturing.",
     metrics: [], features: [], visual: "gears" },
 ];
 
