@@ -12,15 +12,16 @@ export default function CategorySelector() {
             key={c.id}
             data-testid={`category-btn-${c.id}`}
             onClick={() => setActiveId(c.id)}
-            className="relative text-left p-3 border bg-zinc-900/40 hover:bg-zinc-900/70 transition-colors group"
+            className="relative text-left p-3 paper-card hover:bg-paper-soft transition-colors"
             style={{
-              borderColor: isActive ? c.accent : "rgba(255,255,255,0.06)",
+              borderColor: isActive ? c.accent : undefined,
+              boxShadow: isActive ? `0 0 0 1px ${c.accent}` : undefined,
             }}
           >
-            <div className="font-mono-tight text-[9px] tracking-widest text-zinc-500">{c.code}</div>
+            <div className="font-mono-tight text-[9px] tracking-widest text-ink-soft">{c.code}</div>
             <div
-              className="font-display text-base font-bold mt-1 transition-colors"
-              style={{ color: isActive ? c.accent : "#fafafa" }}
+              className="font-display text-base font-bold mt-1 transition-colors text-ink"
+              style={{ color: isActive ? c.accent : undefined }}
             >
               {c.name}
             </div>
@@ -33,7 +34,7 @@ export default function CategorySelector() {
             )}
             <div
               className="absolute right-2 top-2 h-1.5 w-1.5 rounded-full transition-opacity"
-              style={{ backgroundColor: c.accent, opacity: isActive ? 1 : 0.3 }}
+              style={{ backgroundColor: c.accent, opacity: isActive ? 1 : 0.35 }}
             />
           </button>
         );

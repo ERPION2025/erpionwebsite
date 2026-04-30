@@ -8,11 +8,11 @@ export default function ServicesSection() {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-20" data-testid="services-section">
-      <div className="font-mono-tight text-[10px] tracking-widest text-zinc-500 mb-2">SERVICE PILLARS</div>
-      <h2 className="font-display text-4xl sm:text-5xl font-black tracking-tighter">
-        Our ERPion Services.
+      <div className="font-mono-tight text-[10px] tracking-widest text-ink-soft mb-2">SERVICE PILLARS</div>
+      <h2 className="font-display text-4xl sm:text-5xl font-black tracking-tighter text-ink">
+        Our <span className="font-serif-display italic">ERPion</span> Services.
       </h2>
-      <p className="text-zinc-400 mt-3 max-w-2xl">
+      <p className="text-ink-soft mt-3 max-w-2xl">
         Comprehensive ERP + AI solutions to transform your business operations and drive sustainable growth.
       </p>
 
@@ -25,17 +25,17 @@ export default function ServicesSection() {
             viewport={{ once: true }}
             transition={{ delay: i * 0.04 }}
             data-testid={`service-${s.id}`}
-            className="relative border border-white/10 bg-zinc-900/30 p-6 group hover:bg-zinc-900/50 transition-colors"
+            className="relative paper-card p-6 group hover:bg-paper-soft transition-colors"
           >
             <div className="flex items-center justify-between">
-              <span className="font-mono-tight text-[10px] tracking-widest text-zinc-500">{s.code}</span>
+              <span className="font-mono-tight text-[10px] tracking-widest text-ink-soft">{s.code}</span>
               <span className="h-2 w-2 rounded-full" style={{ backgroundColor: s.accent }} />
             </div>
-            <h3 className="font-display font-bold text-2xl mt-3 tracking-tight text-zinc-50">{s.title}</h3>
-            <p className="text-sm text-zinc-400 mt-2">{s.summary}</p>
+            <h3 className="font-display font-bold text-2xl mt-3 tracking-tight text-ink">{s.title}</h3>
+            <p className="text-sm text-ink-soft mt-2">{s.summary}</p>
             <ul className="mt-5 space-y-1.5">
               {(s.bullets || []).map((b) => (
-                <li key={b} className="flex items-start gap-2.5 text-sm text-zinc-300">
+                <li key={b} className="flex items-start gap-2.5 text-sm text-ink">
                   <span className="mt-2 h-1 w-1 shrink-0" style={{ backgroundColor: s.accent }} />
                   <span>{b}</span>
                 </li>

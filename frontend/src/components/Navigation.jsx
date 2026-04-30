@@ -8,7 +8,7 @@ const links = [
   { to: "/services", label: "Services" },
   { to: "/modules", label: "Modules" },
   { to: "/industries", label: "Industries" },
-  { to: "/pricing", label: "Pricing" },
+  { to: "/case-studies", label: "Case Studies" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -21,19 +21,19 @@ export default function Navigation() {
   return (
     <header
       data-testid="site-nav"
-      className="sticky top-0 z-50 border-b border-white/5 bg-zinc-950/70 backdrop-blur-xl"
+      className="sticky top-0 z-40 border-b border-ink/10 bg-paper/80 backdrop-blur-xl"
     >
       <div className="mx-auto max-w-7xl px-6 flex h-16 items-center justify-between">
         <Link to="/" data-testid="brand-logo" className="flex items-center gap-3 group">
           <div
             className="h-7 w-7 grid place-items-center font-mono-tight text-[10px] font-semibold transition-colors"
-            style={{ backgroundColor: active.accent, color: "#09090b" }}
+            style={{ backgroundColor: active.accent, color: "#fbf6ec" }}
           >
             {brand.mark || "ER"}
           </div>
           <div className="leading-none">
-            <div className="font-display font-bold text-zinc-50 text-lg tracking-tighter">{brand.name}</div>
-            <div className="font-mono-tight text-[9px] text-zinc-500">ERP • AI • CUSTOM APPS</div>
+            <div className="font-display font-bold text-ink text-lg tracking-tighter">{brand.name}</div>
+            <div className="font-mono-tight text-[9px] text-ink-soft">ERP • AI • CUSTOM APPS</div>
           </div>
         </Link>
 
@@ -45,7 +45,7 @@ export default function Navigation() {
                 key={l.to}
                 to={l.to}
                 data-testid={`nav-${l.label.toLowerCase().replace(/\s/g, "-")}`}
-                className="relative px-3 py-2 font-mono-tight text-[11px] uppercase tracking-widest text-zinc-400 hover:text-zinc-50 transition-colors"
+                className="relative px-3 py-2 font-mono-tight text-[11px] uppercase tracking-widest text-ink-soft hover:text-ink transition-colors"
               >
                 {l.label}
                 {activeRoute && (

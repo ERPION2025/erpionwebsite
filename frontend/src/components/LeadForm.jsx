@@ -38,19 +38,19 @@ export default function LeadForm({ source = "contact", title, subtitle }) {
 
   if (done) {
     return (
-      <div data-testid="lead-success" className="border p-10 text-center" style={{ borderColor: active.accent }}>
+      <div data-testid="lead-success" className="paper-card p-10 text-center" style={{ borderColor: active.accent }}>
         <div className="font-mono-tight text-[11px] tracking-widest" style={{ color: active.accent }}>● TRANSMISSION RECEIVED</div>
-        <h3 className="font-display font-black text-3xl tracking-tighter mt-3 text-zinc-50">You're in the queue.</h3>
-        <p className="text-zinc-400 mt-2">Expect a reply from our team in under 24 hours.</p>
+        <h3 className="font-display font-black text-3xl tracking-tighter mt-3 text-ink">You're in the queue.</h3>
+        <p className="text-ink-soft mt-2">Expect a reply from our team in under 24 hours.</p>
       </div>
     );
   }
 
   return (
-    <form onSubmit={submit} data-testid="lead-form" className="border border-white/10 bg-zinc-900/30 p-7 space-y-4">
-      <div className="font-mono-tight text-[11px] tracking-widest text-zinc-500">{source.toUpperCase()} FORM</div>
-      <h2 className="font-display font-black text-3xl tracking-tighter">{title}</h2>
-      {subtitle && <p className="text-zinc-400 -mt-2">{subtitle}</p>}
+    <form onSubmit={submit} data-testid="lead-form" className="paper-card p-7 space-y-4">
+      <div className="font-mono-tight text-[11px] tracking-widest text-ink-soft">{source.toUpperCase()} FORM</div>
+      <h2 className="font-display font-black text-3xl tracking-tighter text-ink">{title}</h2>
+      {subtitle && <p className="text-ink-soft -mt-2">{subtitle}</p>}
 
       <div className="grid sm:grid-cols-2 gap-3">
         <Field label="NAME *" name="name" form={form} setForm={setForm} testId="lead-name" />
@@ -58,12 +58,12 @@ export default function LeadForm({ source = "contact", title, subtitle }) {
         <Field label="COMPANY" name="company" form={form} setForm={setForm} testId="lead-company" />
         <Field label="PHONE" name="phone" form={form} setForm={setForm} testId="lead-phone" />
         <div className="sm:col-span-2">
-          <label className="font-mono-tight text-[10px] tracking-widest text-zinc-500">DOMAIN</label>
+          <label className="font-mono-tight text-[10px] tracking-widest text-ink-soft">DOMAIN</label>
           <select
             data-testid="lead-category"
             value={form.category}
             onChange={(e) => setForm({ ...form, category: e.target.value })}
-            className="w-full mt-1 bg-zinc-950 border border-white/10 px-3 py-2.5 text-sm text-zinc-100 focus:outline-none focus:border-white/40"
+            className="w-full mt-1 bg-paper border border-ink/15 px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-ink/40"
           >
             {categories.map((c) => (
               <option key={c.id} value={c.id}>{c.name}</option>
@@ -71,13 +71,13 @@ export default function LeadForm({ source = "contact", title, subtitle }) {
           </select>
         </div>
         <div className="sm:col-span-2">
-          <label className="font-mono-tight text-[10px] tracking-widest text-zinc-500">MESSAGE</label>
+          <label className="font-mono-tight text-[10px] tracking-widest text-ink-soft">MESSAGE</label>
           <textarea
             data-testid="lead-message"
             value={form.message}
             onChange={(e) => setForm({ ...form, message: e.target.value })}
             rows={4}
-            className="w-full mt-1 bg-zinc-950 border border-white/10 px-3 py-2.5 text-sm text-zinc-100 focus:outline-none focus:border-white/40 resize-none"
+            className="w-full mt-1 bg-paper border border-ink/15 px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-ink/40 resize-none"
             placeholder="What problem are you trying to solve?"
           />
         </div>
@@ -88,7 +88,7 @@ export default function LeadForm({ source = "contact", title, subtitle }) {
         disabled={busy}
         data-testid="lead-submit"
         className="font-mono-tight text-[11px] uppercase tracking-widest px-6 py-3 disabled:opacity-50 transition-transform hover:-translate-y-[1px]"
-        style={{ backgroundColor: active.accent, color: "#09090b" }}
+        style={{ backgroundColor: active.accent, color: "#fbf6ec" }}
       >
         {busy ? "TRANSMITTING…" : "SUBMIT →"}
       </button>
@@ -99,13 +99,13 @@ export default function LeadForm({ source = "contact", title, subtitle }) {
 function Field({ label, name, type = "text", form, setForm, testId }) {
   return (
     <div>
-      <label className="font-mono-tight text-[10px] tracking-widest text-zinc-500">{label}</label>
+      <label className="font-mono-tight text-[10px] tracking-widest text-ink-soft">{label}</label>
       <input
         data-testid={testId}
         type={type}
         value={form[name]}
         onChange={(e) => setForm({ ...form, [name]: e.target.value })}
-        className="w-full mt-1 bg-zinc-950 border border-white/10 px-3 py-2.5 text-sm text-zinc-100 focus:outline-none focus:border-white/40"
+        className="w-full mt-1 bg-paper border border-ink/15 px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-ink/40"
       />
     </div>
   );

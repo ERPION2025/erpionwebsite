@@ -16,7 +16,7 @@ export default function AIConsoleTerminal() {
     {
       role: "assistant",
       content:
-        "SYSTEM ONLINE. I am NEXUS — your software consultant. Tell me your business problem and I'll recommend the right solution: ERP, OMS, IMS, CRM, ZOHO/marketplace integration, or a custom AI workflow.",
+        "Hello — I am NEXUS, your software consultant. Tell me your business problem and I'll recommend the right solution: ERP, OMS, IMS, CRM, ZOHO/marketplace integration, or a custom AI workflow.",
     },
   ]);
   const [input, setInput] = useState("");
@@ -44,7 +44,7 @@ export default function AIConsoleTerminal() {
     } catch (err) {
       setMessages((m) => [
         ...m,
-        { role: "assistant", content: "ERROR: Could not reach NEXUS. Try again." },
+        { role: "assistant", content: "Sorry — I couldn't reach the server. Please try again." },
       ]);
     } finally {
       setBusy(false);
@@ -60,21 +60,21 @@ export default function AIConsoleTerminal() {
   return (
     <div
       data-testid="ai-console-terminal"
-      className="border bg-zinc-950/80 backdrop-blur-xl"
-      style={{ borderColor: `${active.accent}55` }}
+      className="paper-card overflow-hidden"
+      style={{ boxShadow: `0 12px 40px ${active.accent}20, 0 1px 0 rgba(255,255,255,0.6) inset` }}
     >
-      {/* Header bar */}
-      <div className="flex items-center justify-between px-4 py-3 border-b border-white/5">
+      {/* Header */}
+      <div className="flex items-center justify-between px-4 py-3 border-b border-ink/10 bg-paper-soft">
         <div className="flex items-center gap-3">
           <div className="flex gap-1.5">
-            <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
-            <span className="h-2.5 w-2.5 rounded-full bg-zinc-700" />
+            <span className="h-2.5 w-2.5 rounded-full bg-ink/15" />
+            <span className="h-2.5 w-2.5 rounded-full bg-ink/15" />
             <span
               className="h-2.5 w-2.5 rounded-full animate-pulse"
               style={{ backgroundColor: active.accent }}
             />
           </div>
-          <span className="font-mono-tight text-[10px] tracking-widest text-zinc-400">
+          <span className="font-mono-tight text-[10px] tracking-widest text-ink-soft">
             NEXUS CONSULT • SESSION {sessionId.slice(0, 8)}
           </span>
         </div>
@@ -84,7 +84,7 @@ export default function AIConsoleTerminal() {
       </div>
 
       {/* Transcript */}
-      <div ref={scrollRef} className="h-[340px] overflow-y-auto p-5 space-y-4 font-mono-tight text-[13px]">
+      <div ref={scrollRef} className="h-[340px] overflow-y-auto p-5 space-y-4 font-mono-tight text-[13px] bg-paper-card">
         {messages.map((m, i) => (
           <motion.div
             key={i}
@@ -94,11 +94,11 @@ export default function AIConsoleTerminal() {
           >
             <span
               className="shrink-0 w-12 text-[10px] tracking-widest"
-              style={{ color: m.role === "user" ? "#a1a1aa" : active.accent }}
+              style={{ color: m.role === "user" ? "#5a5046" : active.accent }}
             >
               {m.role === "user" ? "USER >" : "NEXUS >"}
             </span>
-            <p className="text-zinc-200 whitespace-pre-wrap leading-relaxed">{m.content}</p>
+            <p className="text-ink whitespace-pre-wrap leading-relaxed">{m.content}</p>
           </motion.div>
         ))}
         {busy && (
@@ -106,19 +106,19 @@ export default function AIConsoleTerminal() {
             <span className="shrink-0 w-12 text-[10px] tracking-widest" style={{ color: active.accent }}>
               NEXUS &gt;
             </span>
-            <span className="text-zinc-500 cursor-blink">analysing</span>
+            <span className="text-ink-soft cursor-blink">analysing</span>
           </div>
         )}
       </div>
 
       {/* Suggestions */}
-      <div className="px-5 pb-3 flex flex-wrap gap-2">
+      <div className="px-5 pb-3 pt-3 flex flex-wrap gap-2 bg-paper-card">
         {suggestions.map((s, i) => (
           <button
             key={i}
             data-testid={`chat-suggestion-${i}`}
             onClick={() => setInput(s)}
-            className="text-[11px] font-mono-tight tracking-wide text-zinc-400 border border-white/10 px-2.5 py-1.5 hover:text-zinc-50 hover:border-white/30 transition-colors"
+            className="text-[11px] font-mono-tight tracking-wide text-ink-soft border border-ink/15 px-2.5 py-1.5 hover:text-ink hover:border-ink/40 transition-colors bg-paper"
           >
             {s}
           </button>
@@ -126,7 +126,7 @@ export default function AIConsoleTerminal() {
       </div>
 
       {/* Input */}
-      <form onSubmit={send} className="flex items-stretch border-t border-white/5">
+      <form onSubmit={send} className="flex items-stretch border-t border-ink/10 bg-paper-soft">
         <span
           className="grid place-items-center px-4 font-mono-tight text-xs tracking-widest"
           style={{ color: active.accent }}
@@ -138,14 +138,14 @@ export default function AIConsoleTerminal() {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder="DESCRIBE YOUR BUSINESS CHALLENGE…"
-          className="flex-1 bg-transparent outline-none font-mono-tight text-sm text-zinc-100 placeholder:text-zinc-600 py-3 tracking-wide"
+          className="flex-1 bg-transparent outline-none font-mono-tight text-sm text-ink placeholder:text-ink-mute py-3 tracking-wide"
         />
         <button
           data-testid="chat-send"
           type="submit"
           disabled={busy}
           className="px-5 font-mono-tight text-[11px] tracking-widest disabled:opacity-40"
-          style={{ color: "#09090b", backgroundColor: active.accent }}
+          style={{ color: "#fbf6ec", backgroundColor: active.accent }}
         >
           SEND →
         </button>
